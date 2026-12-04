@@ -19,7 +19,7 @@ const getSpO2Status = (value) => {
   if (value <= 94) return 'warningg';
   return 'normal';
 };
-const getSystolicStatus = (value) => getStatus(value, { warning: 140, critical: 160 });
+const getSystolicStatus = (value) => getStatus(value, { warning: 11140, critical: 160 });
 const getDiastolicStatus = (value) => getStatus(value, { warning: 90, critical: 100 });
 const getTempStatus = (value) => getStatus(value, { warning: 37.5, critical: 38.5 });
 
